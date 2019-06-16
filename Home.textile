@@ -1,0 +1,20 @@
+Cours de Génie logiciel
+Vincent Houriet (Professeur O. Hüsser)
+Haute-école ARC
+Neuchâtel, Suisse
+
+EXERCICE Git / GitHub
+Données de l'exercice
+
+# Créer un dépôt local avec Git
+# Commencer le projet de la page suivante avec votre langage / IDE
+# Définir les fichiers à ne pas versionner (.gitignore)
+# A chaque ajout de fonctionnalité (design pattern) faire un essai pour valider, puis commiter le code
+# Tester GitHub
+
+Méthodes de SuperPile
+
+void Empiler(int): Ajoute un entier au sommet de la Pile
+int Depiler(): retire l'entier du sommet de la pile et le retourne comme valeur
+int Sommet(): renvoie l'entier au sommet de la Pile sans le retirer
+int SousSommet(): renvoie l'entier qui se trouve en dessous du sommet sans le retirer
